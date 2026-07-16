@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit Todo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Edit Todo</h1>
+
+  <form id="editTodoForm">
+    <label for="editDescription">Description:</label>
+    <input
+      type="text"
+      id="editDescription"
+      required
+    >
+
+    <br><br>
+
+    <label for="editComplete">Complete:</label>
+    <input
+      type="checkbox"
+      id="editComplete"
+    >
+
+    <br><br>
+
+    <button type="submit">Save Changes</button>
+  </form>
+
+  <script src="app.js"></script>
+</body>
+</html>

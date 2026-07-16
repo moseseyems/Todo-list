@@ -1,0 +1,59 @@
+.heading h1 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+body {
+    padding: 20px;
+}
+.tableTitle {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 8px 12px;
+}
+
+button {
+    margin-top: 5px;
+    cursor: pointer;
+}
+
+.btn {
+    padding: 8px 16px;
+    background-color: green;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+}
+
+.btn a {
+    text-decoration: none;
+    color: #fff;
+}
+
+.delete-button {
+    padding: 8px 16px;
+    background-color: red;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+}
+
+.edit-button {
+    padding: 8px 16px;
+    background-color: blue;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+}

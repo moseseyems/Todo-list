@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="heading">
+        <h1>Todo List</h1>
+        <p id="greeting"></p>
+    </header>
+
+    <main>
+        <table class="tableTitle">
+            <thead>
+                <tr>
+                    <th>Actions</th>
+                    <th>Id</th>
+                    <th>Description</th>
+                    <th>Complete</th>
+                    <th>Created Date</th>
+                    <th>Modified Date</th>
+                </tr>
+            </thead>
+
+            <tbody id="tableBody"></tbody>
+        </table>
+        
+        <button class="btn"> 
+            <a href="add-todo.html" id="add-todo-link">Add a Todo</a>
+        </button>
+    </main>
+
+    <script src="app.js"></script>
+    
+</body>
+</html>
